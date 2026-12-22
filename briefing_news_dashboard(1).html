@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101512">
+<title>Briefing — News Desk</title>
+<style>
+:root{--bg:#101512;--panel:#171e1a;--panel2:#1d2822;--line:#2b3930;--text:#e8eee8;--muted:#9eada2;--accent:#b9d7b0;--accent2:#d6c7a3}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:1000px;margin:auto;padding:32px 20px 50px}
+header{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;border-bottom:1px solid var(--line);padding:10px 0 24px}
+.eyebrow{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:700}
+h1{font-size:clamp(32px,6vw,52px);letter-spacing:-.055em;line-height:1.05;margin:8px 0}
+.subtitle{color:var(--muted);max-width:520px}
+.date{font-size:12px;color:var(--muted);white-space:nowrap}
+.tools{display:flex;gap:10px;margin:22px 0 30px;flex-wrap:wrap}
+input{flex:1;min-width:180px;border:1px solid var(--line);background:var(--panel);color:var(--text);border-radius:9px;padding:12px 14px;font:inherit;outline:none}
+input:focus{border-color:var(--accent)}
+button{border:1px solid var(--line);background:var(--panel2);color:var(--text);border-radius:9px;padding:11px 14px;font:inherit;cursor:pointer}
+button:hover,.card:hover{border-color:#66836a;transform:translateY(-1px)}
+.intro{display:flex;align-items:center;gap:12px;color:var(--muted);font-size:13px;margin-bottom:25px}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--accent);display:inline-block;flex:none}
+section{margin:30px 0}
+.sectionhead{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:12px}
+h2{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent2);margin:0}
+.sectionhead span{font-size:12px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}
+.card{display:flex;flex-direction:column;gap:7px;text-decoration:none;color:var(--text);background:var(--panel);border:1px solid var(--line);border-radius:11px;padding:16px;min-height:112px;transition:.15s ease}
+.card strong{font-size:16px;font-weight:600;letter-spacing:-.02em}
+.card span{color:var(--muted);font-size:13px}
+.card .tag{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-top:auto;padding-top:5px}
+.note{margin-top:34px;padding:15px 17px;border:1px solid var(--line);border-radius:10px;color:var(--muted);font-size:13px;background:#141b16}
+footer{margin-top:24px;color:#758478;font-size:12px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.hidden{display:none!important}
+@media(max-width:520px){.wrap{padding:22px 15px 35px}header{display:block}.date{margin-top:15px}.grid{grid-template-columns:1fr 1fr}.card{padding:13px;min-height:120px}}
+@media(max-width:360px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div><div class="eyebrow">Independent reading, less noise</div><h1>Briefing<span style="color:var(--accent)">.</span></h1><p class="subtitle">A quiet, curated starting point for what’s happening in the world—and what’s worth understanding.</p></div>
+<div class="date">YOUR NEWS DESK</div>
+</header>
+<div class="tools">
+<input id="filter" type="search" placeholder="Search sources or topics…" aria-label="Search sources">
+<button onclick="window.open('https://news.google.com/','_blank')">Google News ↗</button>
+<button onclick="window.open('https://www.reuters.com/world/','_blank')">Reuters World ↗</button>
+</div>
+<div class="intro"><i class="dot"></i> Publisher links, not a social feed. Compare sources on important stories.</div>
+<div id="sections">
+<section><div class="sectionhead"><h2>World &amp; breaking</h2><span>Current events · reporting</span></div><div class="grid">
+<a class="card" href="https://www.reuters.com/" target="_blank" rel="noopener"><strong>Reuters</strong><span>International news, politics, business and breaking coverage.</span><div class="tag">News agency</div></a>
+<a class="card" href="https://apnews.com/" target="_blank" rel="noopener"><strong>Associated Press</strong><span>Global and US reporting, fast updates and fact-focused coverage.</span><div class="tag">News agency</div></a>
+<a class="card" href="https://www.bbc.com/news" target="_blank" rel="noopener"><strong>BBC News</strong><span>World coverage, regional reporting and explainers.</span><div class="tag">Broad coverage</div></a>
+<a class="card" href="https://www.theguardian.com/world" target="_blank" rel="noopener"><strong>The Guardian · World</strong><span>International reporting and analysis; be aware of its editorial perspective.</span><div class="tag">Reporting &amp; analysis</div></a>
+<a class="card" href="https://news.google.com/" target="_blank" rel="noopener"><strong>Google News</strong><span>Find stories and compare coverage from different publishers.</span><div class="tag">News aggregator</div></a>
+</div></section>
+<section><div class="sectionhead"><h2>India</h2><span>National · policy · society</span></div><div class="grid">
+<a class="card" href="https://www.thehindu.com/" target="_blank" rel="noopener"><strong>The Hindu</strong><span>Indian news, public policy and international affairs.</span><div class="tag">Newspaper</div></a>
+<a class="card" href="https://indianexpress.com/" target="_blank" rel="noopener"><strong>The Indian Express</strong><span>News, investigations and explanatory journalism.</span><div class="tag">Newspaper</div></a>
+<a class="card" href="https://www.ptinews.com/" target="_blank" rel="noopener"><strong>Press Trust of India</strong><span>Indian news agency and wire reporting.</span><div class="tag">News agency</div></a>
+</div></section>
+<section><div class="sectionhead"><h2>Science &amp; research</h2><span>Discoveries · evidence</span></div><div class="grid">
+<a class="card" href="https://www.nature.com/news" target="_blank" rel="noopener"><strong>Nature</strong><span>Science news and research developments across disciplines.</span><div class="tag">Science publisher</div></a>
+<a class="card" href="https://www.science.org/news" target="_blank" rel="noopener"><strong>Science / AAAS</strong><span>Scientific discoveries, research and science policy.</span><div class="tag">Science publisher</div></a>
+<a class="card" href="https://www.scientificamerican.com/" target="_blank" rel="noopener"><strong>Scientific American</strong><span>Expert-led science explanations and context.</span><div class="tag">Science magazine</div></a>
+<a class="card" href="https://scholar.google.com/" target="_blank" rel="noopener"><strong>Google Scholar</strong><span>Search academic literature, papers and citations.</span><div class="tag">Research search</div></a>
+<a class="card" href="https://pubmed.ncbi.nlm.nih.gov/" target="_blank" rel="noopener"><strong>PubMed</strong><span>Biomedical and life-science research literature.</span><div class="tag">Research database</div></a>
+</div></section>
+<section><div class="sectionhead"><h2>Technology &amp; AI</h2><span>Computing · engineering · industry</span></div><div class="grid">
+<a class="card" href="https://arstechnica.com/" target="_blank" rel="noopener"><strong>Ars Technica</strong><span>Computing, technology, science and digital policy.</span><div class="tag">Technology reporting</div></a>
+<a class="card" href="https://spectrum.ieee.org/" target="_blank" rel="noopener"><strong>IEEE Spectrum</strong><span>Engineering, robotics, AI and emerging technologies.</span><div class="tag">Engineering</div></a>
+<a class="card" href="https://techcrunch.com/" target="_blank" rel="noopener"><strong>TechCrunch</strong><span>Startups, technology businesses and industry updates.</span><div class="tag">Tech industry</div></a>
+<a class="card" href="https://www.technologyreview.com/" target="_blank" rel="noopener"><strong>MIT Technology Review</strong><span>Emerging technology, AI and their societal impact.</span><div class="tag">Technology analysis</div></a>
+</div></section>
+<section><div class="sectionhead"><h2>Economy &amp; business</h2><span>Markets · policy · data</span></div><div class="grid">
+<a class="card" href="https://www.ft.com/" target="_blank" rel="noopener"><strong>Financial Times</strong><span>Global economy, finance, companies and policy.</span><div class="tag">Business reporting</div></a>
+<a class="card" href="https://www.bloomberg.com/" target="_blank" rel="noopener"><strong>Bloomberg</strong><span>Markets, economics, business and financial news.</span><div class="tag">Business reporting</div></a>
+<a class="card" href="https://www.economist.com/" target="_blank" rel="noopener"><strong>The Economist</strong><span>Global affairs and economic analysis; an editorially distinctive publication.</span><div class="tag">Analysis</div></a>
+<a class="card" href="https://www.imf.org/en/News" target="_blank" rel="noopener"><strong>IMF</strong><span>Economic reports, policy releases and country analysis.</span><div class="tag">Primary source</div></a>
+<a class="card" href="https://www.worldbank.org/en/news" target="_blank" rel="noopener"><strong>World Bank</strong><span>Development news, reports and research.</span><div class="tag">Primary source</div></a>
+</div></section>
+<section><div class="sectionhead"><h2>Official sources &amp; data</h2><span>Go to the documents</span></div><div class="grid">
+<a class="card" href="https://www.un.org/en/" target="_blank" rel="noopener"><strong>United Nations</strong><span>Official statements, reports and international initiatives.</span><div class="tag">Official source</div></a>
+<a class="card" href="https://data.worldbank.org/" target="_blank" rel="noopener"><strong>World Bank Data</strong><span>Country indicators and development statistics.</span><div class="tag">Data</div></a>
+<a class="card" href="https://www.mospi.gov.in/" target="_blank" rel="noopener"><strong>India · MoSPI</strong><span>Official statistics and economic data for India.</span><div class="tag">Government data</div></a>
+<a class="card" href="https://www.rbi.org.in/" target="_blank" rel="noopener"><strong>Reserve Bank of India</strong><span>Monetary policy, banking and official financial releases.</span><div class="tag">Official source</div></a>
+</div></section>
+</div>
+<div class="note">A source can be reputable without being perfectly neutral. This page is a reading shortcut, not a guarantee of truth. For major claims, compare reporting and check original documents or studies.</div>
+<footer><span>BRIEFING · Your personal news launchpad</span><span>Minimal, independent, no algorithmic feed.</span></footer>
+</div>
+<script>
+const input=document.getElementById('filter');
+input.addEventListener('input',()=>{const q=input.value.toLowerCase();document.querySelectorAll('.card').forEach(c=>c.classList.toggle('hidden',!c.textContent.toLowerCase().includes(q)));document.querySelectorAll('section').forEach(s=>s.classList.toggle('hidden',!s.querySelector('.card:not(.hidden)')));});
+</script>
+</body>
+</html>
